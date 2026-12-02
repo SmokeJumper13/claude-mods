@@ -8,16 +8,18 @@ Mods for Claude Code.
 
 ## Install
 
-At the prompt of a Claude Code session:
-
-```
-/plugin install cache-watch --marketplace SmokeJumper13/claude-mods
-```
-
-Answer `y` to add the marketplace, then pick **user** scope so the mod loads in every session.
-
 From a shell:
 
 ```bash
-claude plugin install cache-watch --marketplace SmokeJumper13/claude-mods
+claude plugin marketplace add SmokeJumper13/claude-mods
+claude plugin install cache-watch@claude-mods --scope user
 ```
+
+Or at the prompt of a Claude Code session:
+
+```
+/plugin marketplace add SmokeJumper13/claude-mods
+/plugin install cache-watch@claude-mods
+```
+
+and pick **user** scope so the mod loads in every session. Start a new session afterwards.
