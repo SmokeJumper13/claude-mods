@@ -1,0 +1,10 @@
+{
+  "name": "cache-watch",
+  "version": "0.1.0",
+  "description": "Shows prompt cache status with a countdown and warns before the cache expires",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "SmokeJumper13"
+  }
+}

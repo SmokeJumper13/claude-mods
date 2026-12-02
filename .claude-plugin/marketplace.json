@@ -1,0 +1,16 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "SmokeJumper13"
+  },
+  "metadata": {
+    "description": "Mods for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "cache-watch",
+      "source": "./plugins/cache-watch",
+      "description": "Shows prompt cache status with a countdown and warns before the cache expires"
+    }
+  ]
+}
